@@ -39,9 +39,9 @@ build-binder:
     - ls
     - apk update && apk add curl
     - chmod +x binder/trigger_binder.sh
-    - #binder/trigger_binder.sh https://mybinder.org/build/git/https%3A%2F%2Fgit.rwth-aachen.de%2FIENT%2Fgdet3-demos/master
-    - #binder/trigger_binder.sh https://gke.mybinder.org/build/git/https%3A%2F%2Fgit.rwth-aachen.de%2FIENT%2Fgdet3-demos/master
-    - #binder/trigger_binder.sh https://ovh.mybinder.org/build/git/https%3A%2F%2Fgit.rwth-aachen.de%2FIENT%2Fgdet3-demos/master
+    - binder/trigger_binder.sh https://mybinder.org/build/git/https%3A%2F%2Fgit-ce.rwth-aachen.de%2Fnowack%2Fe-teilchen-jupyter/master
+    #- binder/trigger_binder.sh https://gke.mybinder.org/build/git/https%3A%2F%2Fgit-ce.rwth-aachen.de%2Fnowack%2Fe-teilchen-jupyter/master
+    #- binder/trigger_binder.sh https://ovh.mybinder.org/build/git/https%3A%2F%2Fgit-ce.rwth-aachen.de%2Fnowack%2Fe-teilchen-jupyter/master
     - ls
   only:
     - master
