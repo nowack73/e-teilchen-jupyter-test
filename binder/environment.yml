@@ -4,7 +4,7 @@ channels:
 dependencies:
   - jupyterlab_widgets
   - ipywidgets
-  - numpy=1.26.4
-  - scipy=1.13.0
-  - sympy=1.12
+  - numpy=2.0.0
+  - scipy=1.14.1
+  - sympy=1.13.3
   - ipympl=0.9.3
